@@ -1,6 +1,6 @@
 cask "roga" do
-  version "0.0.13"
-  sha256 "8c21a936d8429151b07c4753d7493d3f60553bbdc105e16921fe6b16f8192427"
+  version "0.0.14"
+  sha256 "a4a2d612bead9f5bdedf773c1d792d2ac42e8cdf8f70c7ce8699b83080a2a5f1"
 
   url "https://github.com/tmarkovski/roga/releases/download/v#{version}/Roga-#{version}.zip",
       verified: "github.com/tmarkovski/roga/"
