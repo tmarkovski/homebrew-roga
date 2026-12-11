@@ -1,6 +1,6 @@
 cask "roga" do
-  version "0.0.18"
-  sha256 "c7d46475efa42d98f8f4d4fa176c47b64a166d96b914f6f5cbd5ace4e34e613c"
+  version "0.0.20"
+  sha256 "bfc2b416c3da77d539d83e8bb8d7e1bba9704cca3964f66888e042425b29659c"
 
   url "https://github.com/tmarkovski/roga/releases/download/v#{version}/Roga-#{version}.zip",
       verified: "github.com/tmarkovski/roga/"
@@ -14,9 +14,11 @@ cask "roga" do
   end
 
   auto_updates true
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
 
   app "Roga.app"
+  # `roga` in a terminal opens a repository in Roga (decision 169).
+  binary "#{appdir}/Roga.app/Contents/Helpers/roga"
 
   zap trash: [
     "~/Library/Application Support/sh.roga.app",
